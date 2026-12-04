@@ -9,8 +9,7 @@ with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
     print(f"Connected to server at {host}:{port}")
 
     # Send a simple HTTP GET request
-    request = b"hello.txt\r\n\r\n"
-    s.sendall(b"hello.txt\r\n\r\n")
+    s.sendall(b"README.md\r\n\r\n")
     print("Sent HTTP GET request")
 
     # Receive the response from the server
